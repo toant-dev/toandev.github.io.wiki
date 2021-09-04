@@ -1,5 +1,3 @@
-# SUBMIT iOS APP TO APPSTORE
-
 ## Summary
 
 Using [AppStoreConnect](https://appstoreconnect.apple.com) to manage your app
