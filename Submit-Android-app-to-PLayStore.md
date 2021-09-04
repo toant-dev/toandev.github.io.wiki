@@ -1,5 +1,3 @@
-# SUBMIT ANDROID APP TO PLAY STORE
-
 ## Summary
 
 Using [Google Play Console](https://play.google.com/apps/publish) to manage your app
