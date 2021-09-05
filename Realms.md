@@ -96,6 +96,34 @@ Realm is distributed under the Apache 2.0 license and backed by MongoDB.
 * Data Sync
 The MongoDB Realm Sync service makes it simple to keep data in sync across users, devices, and your backend in real-time.
 
+# Notifications
+```swift
+/ Observe Realm Notifications
+let token = realm.observe { notification, realm in
+    viewController.updateUI()
+}
+
+// later
+token.invalidate()
+
+var token : NotificationToken?
+token = stepCounter.observe { change in
+    switch change {
+    case .change(let object, let properties):
+        for property in properties {
+            if property.name == "steps" && property.newValue as! Int > 1000 {
+                print("Congratulations, you've exceeded 1000 steps.")
+                token = nil
+            }
+        }
+    case .error(let error):
+        print("An error occurred: \(error)")
+    case .deleted:
+        print("The object was deleted.")
+    }
+}
+```
+
 # Migrations
 ```swift
 // Inside your application(application:didFinishLaunchingWithOptions:)
@@ -113,6 +141,14 @@ let config = Realm.Configuration(
             // Nothing to do!
             // Realm will automatically detect new properties and removed properties
             // And will update the schema on disk automatically
+            
+            // combine name fields into a single field
+            let firstName = oldObject!["firstName"] as! String
+            let lastName = oldObject!["lastName"] as! String
+            newObject!["fullName"] = "\(firstName) \(lastName)"
+            
+            // The renaming operation should be done outside of calls to `enumerateObjects(ofType: _:)`.
+            migration.renameProperty(onType: Person.className(), from: "yearsSinceBirth", to: "age")
         }
     })
 
