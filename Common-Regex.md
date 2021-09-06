@@ -1,7 +1,2 @@
 https://dl.icewarp.com/online_help/203030104.htm
-
-* Check email: 
-
-/^[^\s@]+@[^\s@]+\.[^\s@]+$/
-
-/^(([^<>()[\]\\.,;:\s@"]+(\.[^<>()[\]\\.,;:\s@"]+)*)|(".+"))@((\[[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}\])|(([a-zA-Z\-0-9]+\.)+[a-zA-Z]{2,}))$/
+https://digitalfortress.tech/js/top-15-commonly-used-regex/
