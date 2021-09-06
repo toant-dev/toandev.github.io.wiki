@@ -98,7 +98,7 @@ The MongoDB Realm Sync service makes it simple to keep data in sync across users
 
 # Notifications
 ```swift
-/ Observe Realm Notifications
+// Observe Realm Notifications
 let token = realm.observe { notification, realm in
     viewController.updateUI()
 }
