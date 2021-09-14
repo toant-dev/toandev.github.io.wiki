@@ -1,6 +1,5 @@
 # Comparations
-Reference types share a single copy of their data 
-Value types keep a unique copy of their data.
+Reference types share a single copy of their data. Value types keep a unique copy of their data.
 
 Swift represents a reference type as a "class". This is similar to Objective-C, where everything that inherits from NSObject is stored as a reference type.
 
