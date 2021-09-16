@@ -38,6 +38,22 @@ https://developer.apple.com/documentation/uikit/app_and_environment/managing_you
 * applicationDidEnterBackground: this method is notified when the application goes into a background state after become inactive.
 * applicationWillTerminate: this method is called when the application is about to be finally terminated from memory. If we need to perform any final cleanups, then we can place the code in this method.
 
+New iOS 13
+
+UIApplicationDelegate
+1. func application(_:didFinishLaunchingWithOptions:) -> Bool
+2. func application(_:configurationForConnecting:options:) -> UISceneConfiguration
+3. func application(_:didDiscardSceneSessions:)
+> Some notification handler + deeplink
+
+UISceneDelegate
+1. scene(_:willConnectTo:options:)
+2. sceneDidDisconnect(_:)
+3. sceneDidBecomeActive(_:)
+4. sceneWillResignActive(_:)
+5. sceneWillEnterForeground(_:)
+6. sceneDidEnterBackground(_:)
+
 # View Controller lifecycle
 
 * loadView
